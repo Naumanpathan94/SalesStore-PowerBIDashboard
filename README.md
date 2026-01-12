@@ -1,5 +1,7 @@
 # Superstore Sales Dashboard
 ![Dashboard](image.png)
+
+
 **Power BI analytics** of 9,994 transactions using **star schema** (FactSales + DimCategory/Region/Segment/Date).
 
 ## 📊 Key Insights
@@ -9,7 +11,7 @@
 - **Q4 profit peaks** (seasonal)
 
 ## 🛠️ Features
-- 8 interactive visuals (Treemap, Matrix heatmap)
+- 8 interactive visuals 
 - Advanced DAX: TOPN rankings, DIVIDE margins
 - 4 slicers: Year/Category/Segment/Sub-Category
 - Mobile responsive | <1s interactions
